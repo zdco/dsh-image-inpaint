@@ -1,0 +1,148 @@
+{
+  "name": "dsh-image-inpaint",
+  "version": "0.14.2-inpaint.1",
+  "description": "DeepSeek Harness visual studio fork with PS-like local inpaint for images of ANY aspect ratio: automatic crop + masked paste-back, plus a crypto.randomUUID fallback for LAN HTTP. Based on shanliuling/dsh-image-gen 0.14.2 (Apache-2.0).",
+  "type": "module",
+  "author": "zdco (fork of shanliuling/dsh-image-gen)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zdco/dsh-image-inpaint.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zdco/dsh-image-inpaint/issues"
+  },
+  "homepage": "https://github.com/zdco/dsh-image-inpaint#readme",
+  "icon": "./assets/dsh-image-gen-icon.jpg",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "assets/dsh-image-gen-icon.jpg",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/character-reference/data/*.json",
+    "skills/**/*.md",
+    "cordis.patch.yml",
+    "README.md",
+    "README.en.md",
+    "docs/assets/readme/*.webp",
+    "LICENSE",
+    "CUSTOM-NOTES.md",
+    ".gitignore"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-settings-plugins",
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-ui-tool",
+        "@deepseek-ai/dsh-client-locale"
+      ],
+      "platform": "web"
+    }
+  },
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "ai-agent",
+    "image-generation",
+    "ai-image-generation",
+    "multimodal",
+    "gemini",
+    "openai",
+    "openai-compatible",
+    "seedream",
+    "dashscope",
+    "comfyui",
+    "local-image-generation",
+    "wanx",
+    "aliyun",
+    "volcengine",
+    "byok",
+    "cordis",
+    "inpaint",
+    "image-editing",
+    "local-redraw",
+    "image-inpainting"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=4.0.0 <5",
+    "@deepseek-ai/schemastery": ">=3.18.4 <4",
+    "react": ">=18.2.0 <20",
+    "react-dom": ">=18.2.0 <20"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/cordis": {
+      "optional": true
+    },
+    "@deepseek-ai/schemastery": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    },
+    "react-dom": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "4.0.4",
+    "@deepseek-ai/dsh-agent": "0.1.7-rc.2",
+    "@deepseek-ai/dsh-api-remotes": "0.1.7-rc.2",
+    "@deepseek-ai/dsh-attachment": "0.1.7-rc.2",
+    "@deepseek-ai/dsh-client-connection": "0.1.7-rc.2",
+    "@deepseek-ai/dsh-client-ui-conversation": "0.1.7-rc.2",
+    "@deepseek-ai/dsh-client-ui-settings": "0.1.7-rc.2",
+    "@deepseek-ai/dsh-client-ui-settings-plugins": "0.1.7-rc.2",
+    "@deepseek-ai/dsh-client-ui-sidebar-right": "0.1.7-rc.2",
+    "@deepseek-ai/dsh-client-ui-slots": "0.1.7-rc.2",
+    "@deepseek-ai/dsh-client-ui-tool": "0.1.7-rc.2",
+    "@deepseek-ai/dsh-credentials": "0.1.7-rc.2",
+    "@deepseek-ai/dsh-host-webserver": "0.1.7-rc.2",
+    "@deepseek-ai/dsh-llm": "0.1.7-rc.2",
+    "@deepseek-ai/dsh-session": "0.1.7-rc.2",
+    "@deepseek-ai/dsh-settings": "0.1.7-rc.2",
+    "@deepseek-ai/dsh-tools": "0.1.7-rc.2",
+    "@deepseek-ai/dsh-workspace": "0.1.7-rc.2",
+    "@deepseek-ai/schemastery": "3.18.4",
+    "@types/node": "^22.20.0",
+    "@types/react": "~18.3.1",
+    "lucide-react": "^1.38.0",
+    "mediabunny": "1.66.8",
+    "react": "^18.2.0",
+    "react-dom": "18.3.1",
+    "tldraw": "5.3.0",
+    "tsdown": "^0.22.2",
+    "typescript": "^6.0.3",
+    "unrun": "^0.3.1",
+    "vitest": "^4.1.8"
+  },
+  "packageManager": "pnpm@11.7.0",
+  "dependencies": {
+    "undici": "8.13.1"
+  }
+}
